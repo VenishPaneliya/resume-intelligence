@@ -1,6 +1,6 @@
 # Resume Intelligence — AI Resume & Career Assistant
 
-*(Repository: `semantic-resume-analysis-using-NLP`)*
+*(Repository: `resume-intelligence`)*
 
 Analyzes resumes, recommends suitable roles, compares resumes against job descriptions and
 helps users improve their resumes with AI — **without inventing qualifications**.
